@@ -52,6 +52,9 @@ to
 python manage.py geo_import --divisions helsinki
 python manage.py resources_import --all tprek
 python manage.py resources_import --all kirjastot
-tarvittaessa importtaa dumppi (voi vaatia migraatiot ja createsuperuser ja db:n droppaamista ennen importtia):
+</pre>
+
+if needed, import dumb (might need migrations, superuser creating and (old) db dropping):
+<pre>
 psql -h localhost-d respa-U respa -f file.sql
 </pre>
