@@ -2,7 +2,9 @@ RESPA
 
 Some settings...
 
-> pip3 install virtualenvwrapper
+<pre>
+pip3 install virtualenvwrapper
+</pre>
 
 <pre>
 ~/.bashrc:
@@ -17,11 +19,14 @@ source ~/.local/bin/virtualenvwrapper.sh
 * install postgresql if not already installed (own section)
 + check: sudo apt-get install python-pip python-dev libpq-dev postgresql postgresql-contrib
 
+<pre>
+mkvirtualenv respa
+workon respa
+</pre>
 
-> mkvirtualenv respa
-> workon respa
-
+<pre>
 > pip install -r requirements.txt
+</pre>
 
 <pre>
 (be aware that below commands might be too ”strict”, especially you might want to give ”respa” user login rights etc (here L=nologin,R=no-createrole,S=no-superuser))
@@ -33,9 +38,11 @@ sudo -u postgres psql respa -c "CREATE EXTENSION postgis;"
 
 non-strict user:
 (as postgres-user)
+<pre>
 psql
-> CREATE USER sample_user WITH PASSWORD 'sample_password';
-> CREATE DATABASE sample_database WITH OWNER sample_user;
+CREATE USER sample_user WITH PASSWORD 'sample_password';
+CREATE DATABASE sample_database WITH OWNER sample_user;
+</pre>
 
 <pre>
 python manage.py migrate
