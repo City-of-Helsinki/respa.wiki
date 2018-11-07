@@ -1,7 +1,7 @@
 RESPA
 
+Some settings...
 
-(wrong?: pip3 install --user virtualenvwrapper)
 > pip3 install virtualenvwrapper
 
 ~/.bashrc:
