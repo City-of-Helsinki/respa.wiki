@@ -36,14 +36,6 @@ sudo -u postgres createdb -Orespa respa
 sudo -u postgres psql respa -c "CREATE EXTENSION postgis;"
 </pre>
 
-non-strict user:
-(as postgres-user)
-<pre>
-psql
-CREATE USER sample_user WITH PASSWORD 'sample_password';
-CREATE DATABASE sample_database WITH OWNER sample_user;
-</pre>
-
 <pre>
 python manage.py migrate
 python manage.py createsuperuser  # etc...
