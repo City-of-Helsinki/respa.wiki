@@ -37,10 +37,11 @@ psql
 > CREATE USER sample_user WITH PASSWORD 'sample_password';
 > CREATE DATABASE sample_database WITH OWNER sample_user;
 
+<pre>
 python manage.py migrate
 python manage.py createsuperuser  # etc...
 python manage.py geo_import --municipalities finland
-
+</pre>
 
 copy:
 https://github.com/City-of-Helsinki/django-munigeo/blob/master/munigeo/data/fi/helsinki/config.yml -->
