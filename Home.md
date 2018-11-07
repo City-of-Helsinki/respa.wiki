@@ -43,9 +43,10 @@ python manage.py createsuperuser  # etc...
 python manage.py geo_import --municipalities finland
 </pre>
 
-copy:
-https://github.com/City-of-Helsinki/django-munigeo/blob/master/munigeo/data/fi/helsinki/config.yml -->
-~/.virtualenvs/respa/lib/python3.6/site-packages/munigeo/data/fi/helsinki$ pico config.yml
+add content from:
+https://github.com/City-of-Helsinki/django-munigeo/blob/master/munigeo/data/fi/helsinki/config.yml
+to
+~/.virtualenvs/respa/lib/python3.6/site-packages/munigeo/data/fi/helsinki/config.yml
 
 <pre>
 python manage.py geo_import --divisions helsinki
