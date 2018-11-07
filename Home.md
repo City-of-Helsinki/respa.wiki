@@ -4,21 +4,18 @@ Some settings...
 
 > pip3 install virtualenvwrapper
 
+<pre>
 ~/.bashrc:
-
 WORKON_HOME=$HOME/.virtualenvs
 PROJECT_HOME=$HOME/development
 VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
 VIRTUALENVWRAPPER_VIRTUALENV=~/.local/bin/virtualenv
 source ~/.local/bin/virtualenvwrapper.sh
-
+</pre>
 
 
 * install postgresql if not already installed (own section)
 + check: sudo apt-get install python-pip python-dev libpq-dev postgresql postgresql-contrib
-
-
-
 
 
 > mkvirtualenv respa
