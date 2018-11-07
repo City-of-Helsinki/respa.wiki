@@ -54,7 +54,7 @@ python manage.py resources_import --all tprek
 python manage.py resources_import --all kirjastot
 </pre>
 
-if needed, import dumb (might need migrations, superuser creating and (old) db dropping):
+if needed, import dump (might need migrations, superuser creating and (old) db dropping):
 <pre>
 psql -h localhost-d respa-U respa -f file.sql
 </pre>
