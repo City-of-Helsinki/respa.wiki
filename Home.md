@@ -45,12 +45,14 @@ python manage.py createsuperuser  # etc...
 python manage.py geo_import --municipalities finland
 
 
-kopioi:
+copy:
 https://github.com/City-of-Helsinki/django-munigeo/blob/master/munigeo/data/fi/helsinki/config.yml -->
 ~/.virtualenvs/respa/lib/python3.6/site-packages/munigeo/data/fi/helsinki$ pico config.yml
 
+<pre>
 python manage.py geo_import --divisions helsinki
 python manage.py resources_import --all tprek
 python manage.py resources_import --all kirjastot
 tarvittaessa importtaa dumppi (voi vaatia migraatiot ja createsuperuser ja db:n droppaamista ennen importtia):
 psql -h localhost-d respa-U respa -f file.sql
+</pre>
