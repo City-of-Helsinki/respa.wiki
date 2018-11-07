@@ -2,7 +2,7 @@ RESPA
 
 
 (wrong?: pip3 install --user virtualenvwrapper)
-pip3 install virtualenvwrapper
+> pip3 install virtualenvwrapper
 
 ~/.bashrc:
 
@@ -21,16 +21,18 @@ source ~/.local/bin/virtualenvwrapper.sh
 
 
 
-mkvirtualenv respa
-workon respa
+> mkvirtualenv respa
+> workon respa
 
-pip install -r requirements.txt
+> pip install -r requirements.txt
 
+<pre>
 (be aware that below commands might be too ”strict”, especially you might want to give ”respa” user login rights etc (here L=nologin,R=no-createrole,S=no-superuser))
 sudo -u postgres createuser -L -R -S respa
 sudo -u postgres psql -d template1 -c "create extension hstore;"
 sudo -u postgres createdb -Orespa respa
 sudo -u postgres psql respa -c "CREATE EXTENSION postgis;"
+</pre>
 
 non-strict user:
 (as postgres-user)
